@@ -1,0 +1,21 @@
+# Maven / Spring Boot build output
+target/
+*.class
+*.log
+
+# Spring Boot runtime files
+*.pid
+*.seed
+*.pid.lock
+
+# IDE / Editor
+.vscode/
+
+# macOS
+.DS_Store
+
+# Env and local overrides
+.env
+.env.*
+!.env.example
+
